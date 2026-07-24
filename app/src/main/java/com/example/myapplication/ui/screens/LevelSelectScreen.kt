@@ -93,16 +93,6 @@ fun LevelSelectScreen(
         StarryBackground()
 
         Column(modifier = Modifier.fillMaxSize()) {
-            TopAppBar(
-                title = { 
-                    Column {
-                        Text("CRYSTAL CAVERNS", fontWeight = FontWeight.Black, fontSize = 22.sp, color = Color.White)
-                        Text("CHAPTER 1: THE BEGINNING", fontSize = 12.sp, color = Color(0xFFFFD600).copy(alpha = 0.8f))
-                    }
-                },
-                colors = TopAppBarDefaults.topAppBarColors(containerColor = Color.Transparent)
-            )
-
             LazyColumn(
                 state = listState,
                 modifier = Modifier.fillMaxSize(),

@@ -1,4 +1,4 @@
-# Word Puzzle Game - Android Developer Assessment
+# Word Puzzle Game - Android Developer Assessment - BlackLight Games
 
 A highly polished, Wordscapes-style word puzzle game built with modern Android development practices.
 
@@ -60,9 +60,9 @@ data class GridWord(
 
 ---
 
-## How to Build the APK
-1. Open the project in **Android Studio**.
-2. Go to **Build > Build Bundle(s) / APK(s) > Build APK(s)**.
-3. Android Studio will process the build. Once finished, a notification will appear.
-4. Click **'locate'** in the notification to find your `app-debug.apk`.
-   - Path: `app/build/outputs/apk/debug/app-debug.apk`
+## How to Access the App
+The playable APK is included as a binary asset in the **GitHub Releases** section of this repository:
+1. Navigate to the [Releases](https://github.com/tanu146/word_puzzle/releases) page.
+2. Under the latest release (e.g., `v1.0`), look for the **Assets** section.
+3. Download the `app-debug.apk` file.
+4. Transfer it to your Android device and install (ensure "Install from Unknown Sources" is enabled).
